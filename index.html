@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Crayon to Cryptography by Keshav Jha: free this Christmas</title>
+<meta name="description" content="Cybersecurity books for every age, guided by Sentinel the Fox. Two books free this Christmas in PDF and EPUB.">
+<style>
+:root{color-scheme:light;--bg:#fff;--ink:#111;--soft:#555;--red:#b3122e;--pine:#12533a;--line:#ddd;--snow:#c9d3de}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font:16px/1.7 "DejaVu Sans",Verdana,sans-serif;overflow-x:hidden}
+a{color:inherit}
+a:focus-visible{outline:3px solid var(--red);outline-offset:3px}
+.wrap{max-width:1040px;margin:auto;padding:0 22px}
+section{padding:72px 0;border-top:1px solid var(--line);position:relative}
+h1,h2,h3{line-height:1.25}
+h1{font-size:clamp(1.7rem,6vw,3.6rem);text-transform:uppercase}
+h2{font-size:clamp(1.4rem,3.5vw,2rem);text-align:center;margin-bottom:12px}
+.center{text-align:center;color:var(--soft);max-width:60ch;margin:0 auto 40px}
+nav{display:flex;justify-content:center;gap:12px;flex-wrap:wrap;padding-top:8px;font-size:.85rem}
+nav b{text-transform:uppercase}
+header{text-align:center;padding:40px 0 70px}
+.hero-fox{width:min(330px,75vw);overflow:visible;display:block;margin:20px auto 30px}
+.hero-fox .art polyline{stroke-dasharray:1;stroke-dashoffset:1;animation:draw 2s ease forwards}
+@keyframes draw{to{stroke-dashoffset:0}}
+.btn{display:inline-block;border:2px solid var(--ink);padding:12px 22px;text-decoration:none;font-weight:700;font-size:.9rem}
+.btn.fill{background:var(--ink);border-color:var(--ink);color:var(--bg)}
+.btn:hover{box-shadow:4px 4px 0 var(--line)}
+header p{margin:14px auto 28px;max-width:52ch;color:var(--soft)}
+.book{display:grid;grid-template-columns:minmax(0,300px) 1fr;gap:48px;align-items:center;margin-top:56px}
+.cover{aspect-ratio:2/3;background:#fff;color:#111;border:1px solid #ccc;box-shadow:10px 12px 0 rgba(120,130,140,.22);display:flex;flex-direction:column;justify-content:space-between;align-items:center;text-align:center;padding:16% 8% 9%;position:relative;text-transform:uppercase;font-size:.78rem}
+.cover strong{font-size:.9rem}
+.cover svg{width:52%;color:#111}
+.price{margin:18px 0;display:flex;align-items:baseline;gap:14px;flex-wrap:wrap}
+.price s{color:var(--soft);font-size:1.2rem;text-decoration-color:var(--red);text-decoration-thickness:2px}
+.price b{font-size:2rem;color:var(--red)}
+.book ul{padding-left:20px;margin:14px 0;color:var(--soft)}
+.dl{display:flex;gap:14px;flex-wrap:wrap}
+.soon{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:36px;max-width:860px;margin:auto}
+.soon .cover{font-size:.66rem}
+.soon .cover strong{font-size:.72rem}
+.soon p{text-align:center;margin-top:22px;font-size:.85rem;color:var(--soft)}
+.about{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:36px}
+.about h3{color:var(--pine);font-size:1.05rem;margin-bottom:8px}
+footer{border-top:1px solid var(--line);text-align:center;padding:48px 22px}
+footer svg{width:70px}
+@media (max-width:680px){.book{grid-template-columns:1fr;gap:30px}.book .cover{width:min(280px,88%);margin:auto}}
+@media (prefers-reduced-motion:reduce){.hero-fox .art polyline{animation:none;stroke-dashoffset:0}html{scroll-behavior:auto}}
+.stage{perspective:1400px;padding:0 14px 0 30px}
+.cover{--d:42px;transform-style:preserve-3d;transform:rotateY(28deg);transition:transform .5s;box-shadow:none;border-color:#999}
+.cover::before{content:"";position:absolute;top:-1px;left:-1px;width:var(--d);height:calc(100% + 2px);background:linear-gradient(90deg,#e8e8e8,#bbb);border:1px solid #999;transform-origin:left;transform:rotateY(90deg)}
+.cover::after{content:"";position:absolute;inset:0;background:#ddd;transform:translateZ(calc(-1 * var(--d)));box-shadow:24px 24px 34px rgba(0,0,0,.3)}
+.stage:hover .cover{transform:rotateY(8deg)}
+.soon .cover{--d:28px}
+@media (max-width:680px){.book .stage{width:min(260px,80%);margin:auto}.book .stage .cover{width:100%}}
+@media (prefers-reduced-motion:reduce){.cover{transition:none}}
+.sleigh{position:fixed;left:0;top:0;width:min(520px,80vw);z-index:9;pointer-events:none;animation:fly 5.5s linear .3s both}
+@keyframes fly{from{transform:translate(-100%,85vh) rotate(-18deg)}to{transform:translate(105vw,-45vh) rotate(-18deg);visibility:hidden}}
+@media (prefers-reduced-motion:reduce){.sleigh{display:none}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+<symbol id="fox" viewBox="500 850 600 660">
+<g fill="none" stroke="currentColor" stroke-width="9" stroke-linejoin="round" stroke-linecap="round">
+<path d="M800 1490L515 1260L560 1110V865L710 1000H890L1040 865V1110L1085 1260L800 1490M560 865L620 1065L710 1000M1040 865L980 1065L890 1000M560 1110L710 1220L800 1135L890 1220L1040 1110M515 1260L655 1165L710 1220L800 1490L890 1220L945 1165L1085 1260M650 1370L710 1220M950 1370L890 1220"/>
+</g>
+<path fill="currentColor" d="M655 1165L715 1196L738 1250L690 1230ZM945 1165L885 1196L862 1250L910 1230ZM800 1380L840 1425L800 1470L760 1425Z"/>
+</symbol>
+</svg>
+
+
+<svg class="sleigh" viewBox="0 0 520 190" aria-hidden="true">
+<path d="M150 105Q260 135 340 90Q390 120 450 88" fill="none" stroke="#c99a2e" stroke-width="4"/>
+<svg x="62" y="30" width="66" height="72" viewBox="0 0 600 660" color="#111" style="overflow:visible"><path d="M60 415V15L210 150H390L540 15V415L585 410L300 640L15 410Z" fill="#fff"/><use href="#fox"/></svg>
+<path d="M68 44Q92 4 140 40L122 42Z" fill="#d11f35"/><circle cx="140" cy="42" r="7" fill="#fff" stroke="#111" stroke-width="2"/>
+<path d="M20 60Q5 40 25 35Q45 38 40 75Q70 100 130 88Q165 80 170 55Q195 75 170 120Q150 145 110 145H60Q25 135 20 60Z" fill="#d11f35"/>
+<path d="M36 92Q90 120 168 92" fill="none" stroke="#f0c14b" stroke-width="6"/>
+<path d="M60 145V166M130 145V166M15 160Q20 172 45 168H160Q200 165 188 140" fill="none" stroke="#c99a2e" stroke-width="7" stroke-linecap="round"/>
+<g fill="#f0c14b"><circle cx="8" cy="120" r="4"/><circle cx="2" cy="150" r="3"/><circle cx="14" cy="178" r="5"/></g>
+<g transform="translate(280 0)" fill="#8a5a36" stroke="#8a5a36" stroke-linecap="round">
+<ellipse cx="40" cy="105" rx="34" ry="17"/><path d="M62 100L80 70" stroke-width="15"/><ellipse cx="86" cy="66" rx="17" ry="11"/>
+<path d="M18 115L2 140M32 118L28 148M55 116L72 142M64 110L90 128" fill="none" stroke-width="7"/>
+<path d="M80 56L70 28M74 41L60 34M88 56L96 28M92 42L106 36" fill="none" stroke-width="4"/>
+<circle cx="103" cy="68" r="6" fill="#d11f35" stroke="none"/><path d="M66 82L80 92" stroke="#d11f35" stroke-width="6"/></g><g transform="translate(390 0)" fill="#8a5a36" stroke="#8a5a36" stroke-linecap="round">
+<ellipse cx="40" cy="105" rx="34" ry="17"/><path d="M62 100L80 70" stroke-width="15"/><ellipse cx="86" cy="66" rx="17" ry="11"/>
+<path d="M18 115L2 140M32 118L28 148M55 116L72 142M64 110L90 128" fill="none" stroke-width="7"/>
+<path d="M80 56L70 28M74 41L60 34M88 56L96 28M92 42L106 36" fill="none" stroke-width="4"/>
+<circle cx="103" cy="68" r="6" fill="#d11f35" stroke="none"/><path d="M66 82L80 92" stroke="#d11f35" stroke-width="6"/></g>
+</svg>
+<div class="wrap">
+<nav><b><svg viewBox="0 0 600 660" width="30" height="33" aria-hidden="true" style="vertical-align:middle;margin-right:10px"><use href="#fox"/></svg>Crayon to Cryptography</b></nav>
+
+<header>
+<svg class="hero-fox" viewBox="500 790 600 720" role="img" aria-label="Sentinel the Fox in a Santa hat">
+<g class="art" fill="none" stroke="currentColor" stroke-width="7" stroke-linejoin="round" stroke-linecap="round">
+<polyline pathLength="1" points="800,1490 515,1260 560,1110 560,865 710,1000 890,1000 1040,865 1040,1110 1085,1260 800,1490"/>
+<polyline pathLength="1" points="560,865 620,1065 710,1000"/><polyline pathLength="1" points="1040,865 980,1065 890,1000"/>
+<polyline pathLength="1" points="560,1110 710,1220 800,1135 890,1220 1040,1110"/>
+<polyline pathLength="1" points="515,1260 655,1165 710,1220 800,1490 890,1220 945,1165 1085,1260"/>
+<polyline pathLength="1" points="650,1370 710,1220"/><polyline pathLength="1" points="950,1370 890,1220"/>
+</g>
+<path fill="currentColor" d="M655 1165L715 1196L738 1250L690 1230ZM945 1165L885 1196L862 1250L910 1230ZM800 1380L840 1425L800 1470L760 1425Z"/>
+<path fill="#b3122e" d="M690 985Q760 800 930 815Q1000 830 1015 935L945 900L915 985Z"/>
+<rect x="672" y="972" width="265" height="42" rx="21" fill="#fff" stroke="#111" stroke-width="7"/>
+<circle cx="1015" cy="950" r="32" fill="#fff" stroke="#111" stroke-width="7"/>
+</svg>
+<h1>Crayon to Cryptography</h1>
+<p>Cybersecurity books for every age, from a toddler’s first secret code to expert practice. This Christmas, Sentinel the Fox is giving the first two away.</p>
+<a class="btn fill" href="#free">Get your free books</a>
+</header>
+
+<section id="free">
+<h2>Free this Christmas</h2>
+<p class="center">Two complete books, each in PDF and EPUB. No payment and no sign-up.</p>
+
+<article class="book">
+<div class="stage"><div class="cover"><strong>Crayon to Cryptography</strong><svg viewBox="0 0 600 660" aria-hidden="true"><use href="#fox"/></svg><span>Cybersecurity for Toddlers</span><span>Keshav Jha</span></div></div>
+<div>
+<h3>Cybersecurity for Toddlers</h3>
+<p>For ages 2–5, read aloud with a grown-up. Short stories and activities that teach safe habits before little fingers reach a keyboard.</p>
+<ul><li>Passwords are secret clubhouse codes</li><li>Private things stay private</li><li>Ask a trusted grown-up, and you’re never in trouble for telling</li></ul>
+<div class="price"><s aria-label="Price 299 rupees">₹299</s><b>Free for Christmas</b></div>
+<div class="dl">
+<a class="btn fill" href="assets/toddler-88-page-with-cover-preview.pdf" download="Crayon-to-Cryptography-Toddlers.pdf">Download PDF</a>
+<a class="btn" href="assets/crayon-to-cryptography-toddlers.epub" download="Crayon-to-Cryptography-Toddlers.epub">Download EPUB</a>
+</div>
+</div>
+</article>
+
+<article class="book">
+<div class="stage"><div class="cover"><strong>Crayon to Cryptography</strong><svg viewBox="0 0 600 660" aria-hidden="true"><use href="#fox"/></svg><span>Cybersecurity for Beginners</span><span>Keshav Jha</span></div></div>
+<div>
+<h3>Cybersecurity for Beginners</h3>
+<p>For adults starting from zero. Everyday digital safety in plain English, with stories, security tips and chapter quizzes.</p>
+<ul><li>Strong passwords, passkeys and two-factor login</li><li>Phishing, UPI scams and fake support calls</li><li>AI voice clones, deepfakes and what to do if something goes wrong</li></ul>
+<div class="price"><s aria-label="Price 399 rupees">₹399</s><b>Free for Christmas</b></div>
+<div class="dl">
+<a class="btn fill" href="assets/beginner-formatted-with-cover-review.pdf" download="Crayon-to-Cryptography-Beginners.pdf">Download PDF</a>
+<a class="btn" href="assets/cybersecurity-for-beginners-review.epub" download="Crayon-to-Cryptography-Beginners.epub">Download EPUB</a>
+</div>
+</div>
+</article>
+</section>
+
+<section id="soon">
+<h2>Still in Sentinel’s workshop</h2>
+<p class="center">Three more books are on the way.</p>
+<div class="soon">
+<div><div class="stage"><div class="cover"><strong>Crayon to Cryptography</strong><svg viewBox="0 0 600 660" aria-hidden="true"><use href="#fox"/></svg><span>Cybersecurity for Intermediates</span><span>Keshav Jha</span></div></div><p>Coming soon. Networks, encryption and safe hands-on labs.</p></div>
+<div><div class="stage"><div class="cover"><strong>Crayon to Cryptography</strong><svg viewBox="0 0 600 660" aria-hidden="true"><use href="#fox"/></svg><span>Advanced Cybersecurity</span><span>Keshav Jha</span></div></div><p>Coming soon. Testing, forensics and security architecture.</p></div>
+<div><div class="stage"><div class="cover"><strong>Crayon to Cryptography</strong><svg viewBox="0 0 600 660" aria-hidden="true"><use href="#fox"/></svg><span>Cybersecurity for Experts</span><span>Keshav Jha</span></div></div><p>Coming soon. Research-level topics for professionals.</p></div>
+</div>
+</section>
+
+<section id="about">
+<h2>One series that grows with you</h2>
+<p class="center">The same fox and the same ideas, taken a step further in every book.</p>
+<div class="about">
+<div><h3>Meet Sentinel</h3><p>A clever, friendly fox who guides readers through all five books.</p></div>
+<div><h3>Made for families</h3><p>Start a child on the first book while a grown-up reads the second.</p></div>
+<div><h3>Written by Keshav Jha</h3><p>Follow the series on <a href="https://instagram.com/crayontocryptography" target="_blank" rel="noopener">Instagram at @crayontocryptography</a>.</p></div>
+</div>
+</section>
+</div>
+
+<footer>
+<svg viewBox="0 0 600 660" aria-hidden="true"><use href="#fox"/></svg>
+<p>Merry Christmas and stay safe online.<br>© 2026 Keshav Jha</p>
+</footer>
+
+</body>
+</html>
